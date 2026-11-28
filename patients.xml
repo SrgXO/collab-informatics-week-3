@@ -14,7 +14,7 @@
   <patient id="P=102" status = "stable">
   <name>Rakish Khan</name>
   <ward>Neurology</ward> 
-  <condition>Tumor in brain & neck </condition> 
+  <condition>Tumor in brain &amp; neck </condition> 
   <observation code="HR" unit="bpm">100</observation>
   </patient> 
 </clinic>
